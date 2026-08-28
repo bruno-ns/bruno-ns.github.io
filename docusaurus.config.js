@@ -76,6 +76,30 @@ const config = {
     ],
   ],
 
+  plugins: [
+    [
+      '@docusaurus/plugin-content-blog',
+      {
+        id: 'reflexao',
+        path: 'reflexao',
+        routeBasePath: 'reflexao',
+        showReadingTime: true,
+        feedOptions: {
+          type: ['rss', 'atom'],
+          xslt: true,
+        },
+        blogTitle: 'Reflexões',
+        blogDescription: 'Reflexões e pensamentos pessoais',
+        blogSidebarTitle: 'Reflexões recentes',
+        blogSidebarCount: 5,
+        postsPerPage: 'ALL',
+        onInlineTags: 'warn',
+        onInlineAuthors: 'warn',
+        onUntruncatedBlogPosts: 'warn',
+      },
+    ],
+  ],
+
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
@@ -91,7 +115,8 @@ const config = {
           src: 'img/logo.svg',
         },
         items: [
-          {to: '/blog', label: 'Blog', position: 'left'},
+          {to: '/blog', label: 'Blog de Dev', position: 'left'},
+          {to: '/reflexao', label: 'Reflexões', position: 'left'},
           {
             href: 'https://github.com/bruno-ns',
             label: 'GitHub',

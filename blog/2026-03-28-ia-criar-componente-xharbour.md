@@ -5,9 +5,9 @@ authors: bruno-silva
 tags: [ia, harbour]
 ---
 
-A IA realmente consegue programar de forma autónoma numa linguagem "desconhecida" e com pouca documentação? 🤔
+A IA realmente consegue programar de forma autônoma numa linguagem "desconhecida" e com pouca documentação? 🤔
 
-<!-- truncate -->
+{/* truncate */}
 
 **Se você quiser pular a história e ir direto para a prática, vá para a seção: [Insights antes de falar com a IA](#insights-antes-de-falar-com-a-ia).**
 
@@ -69,7 +69,7 @@ A IA fez a leitura em um tempo bom, nem rápido demais mas também não demorou 
 
 Após a leitura, executei um comando próprio da ferramenta de IA (`/init`). Basicamente, isso cria um arquivo chamado `AGENTS.md`, que funciona como um manual de instruções e regras para a IA não se perder durante as sessões. (Muitas IAs utilizam essa mecânica de instrução em nível de projeto, operando diretamente do terminal Linux na pasta raiz).
 
-> Observação: Eu estava utilizando a IA em um terminal linux. Muitas IAs para desenvolvimento estão com esse tipo de interação onde você utiliza o terminal para falar diretamente com a IA e ela tem acesso à pasta ao qual você está no terminal (desde que você autorize a leitura da pasta).
+> Observação: Eu estava utilizando a IA em um terminal Linux. Muitas IAs para desenvolvimento estão com esse tipo de interação onde você utiliza o terminal para falar diretamente com a IA e ela tem acesso à pasta ao qual você está no terminal (desde que você autorize a leitura da pasta).
 
 A IA processou a biblioteca e criou diretrizes de codificação, sintaxe, sugestões de melhorias e padrões de comentários. Isso gerou 6 arquivos Markdown de regras, referenciados no `AGENTS.md`.
 
@@ -91,7 +91,7 @@ Estrutura gerada pela IA para entender o contexto do projeto:
 
 ## Componente
 
-Finalemnte comecei o desenvolvimento do primeiro componente em xHarbour: um input customizado para entrada de dados, como qualquer `<input>` da vida. Descrevi a classe pai da qual herdar, o nome do arquivo, a necessidade de um arquivo `.ch` para constantes (DEFINE no Harbour) e a criação de pseudofunções. Pedi também uma implementação nativa de validação de CPF/CNPJ (com mensagens e mudança de cor de fundo em caso de erro), validação que considero básica para este tipo de componente.
+Finalmente comecei o desenvolvimento do primeiro componente em xHarbour: um input customizado para entrada de dados, como qualquer `<input>` da vida. Descrevi a classe pai da qual herdar, o nome do arquivo, a necessidade de um arquivo `.ch` para constantes (DEFINE no Harbour) e a criação de pseudofunções. Pedi também uma implementação nativa de validação de CPF/CNPJ (com mensagens e mudança de cor de fundo em caso de erro), validação que considero básica para este tipo de componente.
 
 
 Claro que aqui eu estou resumindo bastante o prompt enviado para IA, pois se tratava de várias linhas. Gastei bons 30 minutos elaborando esse prompt detalhado — e mais alguns minutos preparando um café.
@@ -105,11 +105,11 @@ Relatei os detalhes para a IA. Instruí que a função de validação de CPF/CNP
 
 ### Testando o componente
 
-Depois de um belo tempo e mais algumas interações com a IA finalmente fui testar o componete instanciando-o por `REDEFINE` em um _Dialog_. E adivinhe só? Não funcionou, gerou um erro, rsrsrsrs. 
+Depois de um belo tempo e mais algumas interações com a IA finalmente fui testar o componente instanciando-o por `REDEFINE` em um _Dialog_. E adivinhe só? Não funcionou, gerou um erro, rsrsrsrs. 
 
-Já estava esperando um erro. Mas pra minha alegria era algo muito simples, era a falta de declaração de uma constante que vinha da classe pai. Bastou criar a constante no arquivo `.ch` e pronto, por incrivel que pareça **funcionou perfeitamente**, validou o CPF e CNPJ que digitei, exibiu mensagens e mudou a cor do fundo conforme solicitado. 
+Já estava esperando um erro. Mas pra minha alegria era algo muito simples, era a falta de declaração de uma constante que vinha da classe pai. Bastou criar a constante no arquivo `.ch` e pronto, por incrível que pareça **funcionou perfeitamente**, validou o CPF e CNPJ que digitei, exibiu mensagens e mudou a cor do fundo conforme solicitado. 
 
-Fiquei bem surpreso e alegre ao mesmo tempo por conseguir fazer a IA escrever todo o código enquando eu era o copiloto instruindo ela. **Sim, eu não escrevi nada de código, apenas prompts e revisões.**
+Fiquei bem surpreso e alegre ao mesmo tempo por conseguir fazer a IA escrever todo o código enquanto eu era o copiloto instruindo ela. **Sim, eu não escrevi nada de código, apenas prompts e revisões.**
 
 > Teve alguns detalhes bem superficiais aos quais não relatei aqui ao quais julguei não ser necessários para tentar ser mais direto no que eu fiz. Mas tentei relatar aqui cada detalhe feito.
 
@@ -125,16 +125,16 @@ Sigo com o lema de que sou um **eterno aprendiz**: *"Ensine ao justo, e ele aume
 
 ## Fluxo para facilitar a vida
 
-A partir de toda a interação, tive a ideia de criar um fluxo para criação de novos componetes para que a IA não cometesse os mesmo erros. Afinal de contas fluxo e comandos é uma das ferramentas embutida na IA ao qual eu estava utlizando. (Resalvo que isso não é exclusivo mas muitas outras IAs para desenvolvedores usam este mesmo recurso) 
-E acbou criando um arquivo chamado `.iacode/component-flow.md`
+A partir de toda a interação, tive a ideia de criar um fluxo para criação de novos componentes para que a IA não cometesse os mesmo erros. Afinal de contas fluxo e comandos é uma das ferramentas embutida na IA ao qual eu estava utilizando. (Ressalvo que isso não é exclusivo mas muitas outras IAs para desenvolvedores usam este mesmo recurso) 
+E acabou criando um arquivo chamado `.iacode/component-flow.md`
 
-Nesta mesma pegada, criei um fluxo e comando para fazer commit, pra acelerar o meu processo de commit, pricipalemnte a parte de descrever o que foi feito, a parte mais demorada e "chatinha" de fazer. Gerou o arquivo `.iacode/commit-flow.md`
+Nesta mesma pegada, criei um fluxo e comando para fazer commit, pra acelerar o meu processo de commit, principalmente a parte de descrever o que foi feito, a parte mais demorada e "chatinha" de fazer. Gerou o arquivo `.iacode/commit-flow.md`
 
 Agora basta eu enviar o comando `/component` ou `/commit` então a IA irá iniciar um fluxo próprio para cada uma dos pedidos.
 
 ## Próximos passos
 
-Vou continuar evoluindo este componete adicionando busca e validação de CEP, validação de telefone, disparo de eventos e outras necessidades do dia a dia em xHarbour. O objetivo é facilitar o trabalho não apenas meu, mas de toda a equipe.
+Vou continuar evoluindo este componente adicionando busca e validação de CEP, validação de telefone, disparo de eventos e outras necessidades do dia a dia em xHarbour. O objetivo é facilitar o trabalho não apenas meu, mas de toda a equipe.
 
 ## Dados do Projeto
 
