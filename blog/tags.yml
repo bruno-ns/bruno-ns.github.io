@@ -8,6 +8,41 @@ ia:
   permalink: /ia
   description: Tag para assuntos sobre Inteligência Artificial (IA).
 
+agents-md:
+  label: AGENTS.md
+  permalink: /agents-md
+  description: Tag sobre o arquivo AGENTS.md, manual de instruções e regras para IAs de desenvolvimento.
+
+kilo-ai:
+  label: Kilo AI
+  permalink: /kilo-ai
+  description: Tag sobre o uso da IDE Kilo AI com Inteligência Artificial.
+
+opencode:
+  label: opencode
+  permalink: /opencode
+  description: Tag sobre o opencode, ferramenta de IA para desenvolvimento via terminal.
+
+python:
+  label: Python
+  permalink: /python
+  description: Tag sobre a linguagem de programação Python.
+
+fastapi:
+  label: FastAPI
+  permalink: /fastapi
+  description: Tag sobre o framework web assíncrono FastAPI para Python.
+
+prompt-engineering:
+  label: Prompt Engineering
+  permalink: /prompt-engineering
+  description: Tag sobre criação de instruções e prompts para Inteligência Artificial.
+
+segurança:
+  label: Segurança
+  permalink: /seguranca
+  description: Tag sobre segurança, cibersegurança e auditoria de código.
+
 harbour:
   label: Harbour, xHarbour, Clipper
   permalink: /harbour
