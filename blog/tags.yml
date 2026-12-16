@@ -47,3 +47,22 @@ harbour:
   label: Harbour, xHarbour, Clipper
   permalink: /harbour
   description: Harbour é uma linguagem de programação de código aberto, baseada na linguagem Clipper, que é amplamente utilizada para desenvolvimento de aplicativos de negócios. O xHarbour é uma extensão do Harbour, oferecendo recursos adicionais e melhorias. A tag "Harbour, xHarbour, Clipper" abrange tópicos relacionados a essas linguagens de programação, incluindo desenvolvimento, dicas, tutoriais e discussões sobre suas aplicações e comunidades.
+claude-code:
+  label: Claude Code
+  permalink: /claude-code
+  description: Tag sobre o Claude Code, ferramenta de IA da Anthropic para desenvolvimento pelo terminal.
+
+vscode:
+  label: VS Code
+  permalink: /vscode
+  description: Tag sobre o Visual Studio Code, suas extensões e configurações.
+
+fivewin:
+  label: FiveWin
+  permalink: /fivewin
+  description: Tag sobre o FiveWin, biblioteca gráfica (GUI) para Harbour e xHarbour.
+
+debug:
+  label: Debug
+  permalink: /debug
+  description: Tag sobre depuração de código, breakpoints e execução passo a passo.
