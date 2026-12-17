@@ -81,7 +81,7 @@ FUNCTION cad_0001( nAcao, hDados )
         COLUMNS { 'fl_codigo', 'fl_cnpj', 'fl_sigla', 'fl_razao', 'fl_cidade', 'fl_uf' } ;
         HEADERS { 'Filial', 'CNPJ', 'Sigla', 'Razão', 'Cidade', 'UF' } ;
         KEY 'fl_id' ;
-        ACTIONS ExecutaAcaoRetornoPesquisa ;
+        ACTIONS fAcaoDaTelaListagem ;
         DATASET oDsFilial ;
         FORM cad_0001( nAcao, hDados )
 
