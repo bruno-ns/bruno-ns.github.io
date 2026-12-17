@@ -9,7 +9,7 @@ Amor
 
 {/* truncate */}
 
-Alguns dias atrás me deparei com uma imagem de uma pessoa lendo o livro *O Banquete - Platão, Edição Bilíngue da editora 34*, como se trava de um filosofo resolvi dar a chance de pelo menos ler a sinopse e acabei me interessando, ou pode ter sido mais por causa da pessoa que estava lendo, mas em fim, resolvi ler, quando visualizei a discussão a respeito da multifacetada do amor, que no contexto é uma discussão sobre o deus Ero (deus do amor) então resolvi fazer uma exposição sobre o amor exposto na Bíblia.
+Alguns dias atrás me deparei com uma imagem de uma pessoa lendo o livro *O Banquete - Platão, Edição Bilíngue da editora 34*, como se tratava de um filosofo resolvi dar a chance de pelo menos ler a sinopse e acabei me interessando, ou pode ter sido mais por causa da pessoa que estava lendo, mas em fim, resolvi ler, quando visualizei a discussão a respeito da multifacetada do amor, que no contexto é uma discussão sobre o deus Ero (deus do amor) então resolvi fazer uma exposição sobre o amor exposto na Bíblia.
 
 ## Ninguém há tão ruim que o próprio Amor não o torne inspirado para a virtude (livro)
 
