@@ -39,7 +39,12 @@ const config = {
   // may want to replace "en" with "zh-Hans".
   i18n: {
     defaultLocale: 'pt-BR',
-    locales: ['pt-BR'],
+    locales: ['pt-BR', 'en', 'es'],
+    localeConfigs: {
+      'pt-BR': {label: 'Português (BR)', htmlLang: 'pt-BR', direction: 'ltr'},
+      en: {label: 'English', htmlLang: 'en', direction: 'ltr'},
+      es: {label: 'Español', htmlLang: 'es', direction: 'ltr'},
+    },
   },
 
   presets: [
@@ -122,6 +127,7 @@ const config = {
             label: 'GitHub',
             position: 'right',
           },
+          {type: 'localeDropdown', position: 'right'},
         ],
       },
       footer: {

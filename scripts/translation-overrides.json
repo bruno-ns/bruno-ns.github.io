@@ -1,0 +1,88 @@
+{
+  "en": {
+    "code.json": {
+      "theme.ErrorPageContent.title": "This page crashed.",
+      "theme.blog.archive.title": "Archive",
+      "theme.blog.archive.description": "Archive",
+      "theme.blog.paginator.newerEntries": "Newer entries",
+      "theme.blog.paginator.olderEntries": "Older entries",
+      "theme.blog.post.paginator.newerPost": "Newer post",
+      "theme.blog.post.paginator.olderPost": "Older post",
+      "theme.tags.tagsPageLink": "View all tags",
+      "theme.colorToggle.ariaLabel.mode.light": "light mode",
+      "theme.docs.breadcrumbs.navAriaLabel": "Breadcrumbs",
+      "theme.docs.paginator.previous": "Previous",
+      "theme.docs.tagDocListPageTitle.nDocsTagged": "One document tagged|{count} documents tagged",
+      "theme.docs.tagDocListPageTitle": "{nDocsTagged} with \"{tagName}\"",
+      "theme.common.headingLinkTitle": "Direct link to {heading}",
+      "theme.admonition.caution": "caution",
+      "theme.admonition.danger": "danger",
+      "theme.admonition.info": "info",
+      "theme.admonition.note": "note",
+      "theme.admonition.tip": "tip",
+      "theme.admonition.warning": "warning",
+      "theme.AnnouncementBar.closeButtonAriaLabel": "Close",
+      "theme.DocSidebarItem.expandCategoryAriaLabel": "Expand category '{label}'",
+      "theme.DocSidebarItem.collapseCategoryAriaLabel": "Collapse category '{label}'",
+      "theme.blog.post.readingTime.plurals": "One minute read|{readingTime} min read",
+      "theme.docs.breadcrumbs.home": "Home",
+      "theme.docs.sidebar.collapseButtonTitle": "Collapse sidebar",
+      "theme.docs.sidebar.collapseButtonAriaLabel": "Collapse sidebar",
+      "theme.docs.sidebar.navAriaLabel": "Docs sidebar",
+      "theme.docs.sidebar.closeSidebarButtonAriaLabel": "Close sidebar",
+      "theme.docs.sidebar.toggleSidebarButtonAriaLabel": "Toggle sidebar",
+      "theme.docs.sidebar.expandButtonTitle": "Expand sidebar",
+      "theme.docs.sidebar.expandButtonAriaLabel": "Expand sidebar",
+      "theme.docs.DocCard.categoryDescription.plurals": "1 item|{count} items",
+      "theme.tags.tagsPageTitle": "Tags"
+    },
+    "docusaurus-theme-classic/navbar.json": {
+      "item.label.Blog de Dev": "Dev Blog"
+    },
+    "home": {
+      "hero.tagline": "Software Developer"
+    }
+  },
+  "es": {
+    "code.json": {
+      "theme.ErrorPageContent.title": "Esta página se bloqueó.",
+      "theme.blog.paginator.newerEntries": "Publicaciones más recientes",
+      "theme.blog.paginator.olderEntries": "Publicaciones más antiguas",
+      "theme.docs.paginator.previous": "Anterior",
+      "theme.docs.paginator.next": "Siguiente",
+      "theme.docs.tagDocListPageTitle.nDocsTagged": "Un documento etiquetado|{count} documentos etiquetados",
+      "theme.docs.tagDocListPageTitle": "{nDocsTagged} con \"{tagName}\"",
+      "theme.docs.versionBadge.label": "Versión: {versionLabel}",
+      "theme.common.headingLinkTitle": "Enlace directo a {heading}",
+      "theme.lastUpdated.atDate": " el {date}",
+      "theme.tags.tagsPageLink": "Ver todas las etiquetas",
+      "theme.admonition.caution": "precaución",
+      "theme.admonition.danger": "peligro",
+      "theme.admonition.info": "información",
+      "theme.admonition.note": "nota",
+      "theme.admonition.tip": "consejo",
+      "theme.admonition.warning": "advertencia",
+      "theme.AnnouncementBar.closeButtonAriaLabel": "Cerrar",
+      "theme.DocSidebarItem.expandCategoryAriaLabel": "Expandir la categoría '{label}'",
+      "theme.DocSidebarItem.collapseCategoryAriaLabel": "Contraer la categoría '{label}'",
+      "theme.blog.post.readingTime.plurals": "Un minuto de lectura|{readingTime} min de lectura",
+      "theme.blog.post.readMoreLabel": "Leer más sobre {title}",
+      "theme.blog.tagTitle": "{nPosts} con la etiqueta \"{tagName}\"",
+      "theme.blog.author.pageTitle": "{authorName} - {nPosts}",
+      "theme.docs.breadcrumbs.home": "Inicio",
+      "theme.docs.breadcrumbs.navAriaLabel": "Ruta de navegación",
+      "theme.docs.DocCard.categoryDescription.plurals": "1 elemento|{count} elementos",
+      "theme.tags.tagsPageTitle": "Etiquetas"
+    },
+    "docusaurus-theme-classic/navbar.json": {
+      "title": "Bruno.",
+      "item.label.Blog de Dev": "Blog de desarrollo",
+      "item.label.Reflexões": "Reflexiones"
+    },
+    "home": {
+      "hero.codeRole": "Desarrollador de Software",
+      "hero.tagline": "Desarrollador de Software",
+      "meta.title": "Bruno - Desarrollador de Software"
+    }
+  }
+}

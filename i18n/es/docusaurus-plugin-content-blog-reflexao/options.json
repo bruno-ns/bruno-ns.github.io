@@ -1,0 +1,14 @@
+{
+  "title": {
+    "message": "Reflexiones",
+    "description": "The title for the blog used in SEO"
+  },
+  "description": {
+    "message": "Reflexiones y pensamientos personales.",
+    "description": "The description for the blog used in SEO"
+  },
+  "sidebar.title": {
+    "message": "Reflexiones recientes",
+    "description": "The label for the left sidebar"
+  }
+}

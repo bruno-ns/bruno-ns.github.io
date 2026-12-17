@@ -1,0 +1,218 @@
+{
+  "ui:code.json:en": {
+    "hash": "0c7481e558137e4a7129192aee1999fa4738914e32684a0ee0e22336f2f0a8ee",
+    "provider": "google"
+  },
+  "ui:code.json:es": {
+    "hash": "0c7481e558137e4a7129192aee1999fa4738914e32684a0ee0e22336f2f0a8ee",
+    "provider": "google"
+  },
+  "ui:docusaurus-plugin-content-blog/options.json:en": {
+    "hash": "ddf282bb1d09605b6959a98a830d7c328d81f7b35c6c110dbb9cf2b1691c880b",
+    "provider": "google"
+  },
+  "ui:docusaurus-plugin-content-blog/options.json:es": {
+    "hash": "ddf282bb1d09605b6959a98a830d7c328d81f7b35c6c110dbb9cf2b1691c880b",
+    "provider": "google"
+  },
+  "ui:docusaurus-plugin-content-blog-reflexao/options.json:en": {
+    "hash": "1ecdd1be92934cda09a7d45b10a3bdcb2bca93c20aedd991b104b85e7a82287c",
+    "provider": "google"
+  },
+  "ui:docusaurus-plugin-content-blog-reflexao/options.json:es": {
+    "hash": "1ecdd1be92934cda09a7d45b10a3bdcb2bca93c20aedd991b104b85e7a82287c",
+    "provider": "google"
+  },
+  "ui:docusaurus-plugin-content-docs/current.json:en": {
+    "hash": "1e965df7ae8f7a14bc6fa41f217a7ae95d82ec69f00275b1a848ff0ad5b44f16",
+    "provider": "google"
+  },
+  "ui:docusaurus-plugin-content-docs/current.json:es": {
+    "hash": "1e965df7ae8f7a14bc6fa41f217a7ae95d82ec69f00275b1a848ff0ad5b44f16",
+    "provider": "google"
+  },
+  "ui:docusaurus-theme-classic/footer.json:en": {
+    "hash": "5fce12ff10f89e6debe676ead7ae599a85552de30cba115d66766d6cc96d3dcd",
+    "provider": "google"
+  },
+  "ui:docusaurus-theme-classic/footer.json:es": {
+    "hash": "5fce12ff10f89e6debe676ead7ae599a85552de30cba115d66766d6cc96d3dcd",
+    "provider": "google"
+  },
+  "ui:docusaurus-theme-classic/navbar.json:en": {
+    "hash": "9cba56deef5192c45b2b63eaa616afb80fb8f67472dcae482cd1f063501b5264",
+    "provider": "google"
+  },
+  "ui:docusaurus-theme-classic/navbar.json:es": {
+    "hash": "9cba56deef5192c45b2b63eaa616afb80fb8f67472dcae482cd1f063501b5264",
+    "provider": "google"
+  },
+  "home:en": {
+    "hash": "7de073a8c591308e08dcc04cf6dec98da69174de33192fce72a7dae8f1c08c78",
+    "provider": "google"
+  },
+  "home:es": {
+    "hash": "7de073a8c591308e08dcc04cf6dec98da69174de33192fce72a7dae8f1c08c78",
+    "provider": "google"
+  },
+  "content:blog/2026-03-28-ia-criar-componente-xharbour.md:en": {
+    "hash": "c64318244ba6b86d6856d4ac90398be3459b49a23ea4947b925db2808690eab6",
+    "provider": "google"
+  },
+  "content:blog/2026-03-28-ia-criar-componente-xharbour.md:es": {
+    "hash": "c64318244ba6b86d6856d4ac90398be3459b49a23ea4947b925db2808690eab6",
+    "provider": "google"
+  },
+  "content:blog/2026-08-31-agents-md-o-manual-que-ensina-ia-a-pensar.md:en": {
+    "hash": "d4c2222d2ccbdeb1081095dac50d856e0f949214b16f2784d0e1875e693cccd0",
+    "provider": "google"
+  },
+  "content:blog/2026-08-31-agents-md-o-manual-que-ensina-ia-a-pensar.md:es": {
+    "hash": "d4c2222d2ccbdeb1081095dac50d856e0f949214b16f2784d0e1875e693cccd0",
+    "provider": "google"
+  },
+  "content:blog/2026-09-01-prompt-engineering-para-codigo-como-escrever-instrucoes-que-a-ia-entende.md:en": {
+    "hash": "fece9e0a9486282d49293360cdfb0713154ca9eaa7ad2cf8f7c9fdfb22f9b54c",
+    "provider": "google"
+  },
+  "content:blog/2026-09-01-prompt-engineering-para-codigo-como-escrever-instrucoes-que-a-ia-entende.md:es": {
+    "hash": "fece9e0a9486282d49293360cdfb0713154ca9eaa7ad2cf8f7c9fdfb22f9b54c",
+    "provider": "google"
+  },
+  "content:blog/2026-10-17-ia-aprendeu-xharbour-lendo-codigo-componentes.md:en": {
+    "hash": "31b092c07888e21cc09c3fb3805f46d65a5b335480c3c9e61e97b8a08fb08b83",
+    "provider": "google"
+  },
+  "content:blog/2026-10-17-ia-aprendeu-xharbour-lendo-codigo-componentes.md:es": {
+    "hash": "31b092c07888e21cc09c3fb3805f46d65a5b335480c3c9e61e97b8a08fb08b83",
+    "provider": "google"
+  },
+  "content:blog/2026-10-24-quanto-codigo-deixei-de-escrever-mesma-tela-antes-e-depois.md:en": {
+    "hash": "7c4b5ce45293a01bb940d38faca39ec3d687e62d595ebe5f11a248a4a61aaed4",
+    "provider": "google"
+  },
+  "content:blog/2026-10-24-quanto-codigo-deixei-de-escrever-mesma-tela-antes-e-depois.md:es": {
+    "hash": "7c4b5ce45293a01bb940d38faca39ec3d687e62d595ebe5f11a248a4a61aaed4",
+    "provider": "google"
+  },
+  "content:blog/2026-11-21-debug-linha-a-linha-xharbour-vscode-adeus-interrogacao.md:en": {
+    "hash": "5ca50ef72df0b9f6e1d6b71c6504a9152d50ccd9731fa70af59c62eb33218965",
+    "provider": "google"
+  },
+  "content:blog/2026-11-21-debug-linha-a-linha-xharbour-vscode-adeus-interrogacao.md:es": {
+    "hash": "5ca50ef72df0b9f6e1d6b71c6504a9152d50ccd9731fa70af59c62eb33218965",
+    "provider": "google"
+  },
+  "content:blog/2026-12-05-extensao-sem-manutencao-editor-de-telas-vscode.md:en": {
+    "hash": "26e5a1c0f0e22319edb9eda8596e157ed28e26c968f8047d31ee7d9a41d97dd9",
+    "provider": "google"
+  },
+  "content:blog/2026-12-05-extensao-sem-manutencao-editor-de-telas-vscode.md:es": {
+    "hash": "26e5a1c0f0e22319edb9eda8596e157ed28e26c968f8047d31ee7d9a41d97dd9",
+    "provider": "google"
+  },
+  "content:blog/2026-12-14-retrospectiva-2026-mentor-ia-mao-na-massa.md:en": {
+    "hash": "5cdc1f4c9e7986cf591ac77b70ef32fb88967670a43208e144916b644006c224",
+    "provider": "google"
+  },
+  "content:blog/2026-12-14-retrospectiva-2026-mentor-ia-mao-na-massa.md:es": {
+    "hash": "5cdc1f4c9e7986cf591ac77b70ef32fb88967670a43208e144916b644006c224",
+    "provider": "google"
+  },
+  "content:blog/authors.yml:en": {
+    "hash": "9f6031882708a3499f075ba4ba2c9dd04fa945a6bcca67eedae3e268745ab245",
+    "provider": "google"
+  },
+  "content:blog/authors.yml:es": {
+    "hash": "9f6031882708a3499f075ba4ba2c9dd04fa945a6bcca67eedae3e268745ab245",
+    "provider": "google"
+  },
+  "content:blog/tags.yml:en": {
+    "hash": "b0da8b3b4fb1c7ef38695ab407102d9c2fe3e1cb466457ea0f2e2bde2efe5ec3",
+    "provider": "google"
+  },
+  "content:blog/tags.yml:es": {
+    "hash": "b0da8b3b4fb1c7ef38695ab407102d9c2fe3e1cb466457ea0f2e2bde2efe5ec3",
+    "provider": "google"
+  },
+  "content:reflexao/2025-06-16-proposito-de-deus-ao-cria-o-ser-humano.md:en": {
+    "hash": "84d041c159572a6d35719e135bf314dd19017df25598f5af163f8051cfb2237f",
+    "provider": "google"
+  },
+  "content:reflexao/2025-06-16-proposito-de-deus-ao-cria-o-ser-humano.md:es": {
+    "hash": "84d041c159572a6d35719e135bf314dd19017df25598f5af163f8051cfb2237f",
+    "provider": "google"
+  },
+  "content:reflexao/2025-12-12-diante-do-impossivel-seja-verdadeiro-com-Deus.md:en": {
+    "hash": "8f95b0930551ff9fa91fa68281bfe59761c0403194d48fb92dbc4b4f4ad06d67",
+    "provider": "google"
+  },
+  "content:reflexao/2025-12-12-diante-do-impossivel-seja-verdadeiro-com-Deus.md:es": {
+    "hash": "8f95b0930551ff9fa91fa68281bfe59761c0403194d48fb92dbc4b4f4ad06d67",
+    "provider": "google"
+  },
+  "content:reflexao/2026-01-14-confiabilidade-da-bíblia.md:en": {
+    "hash": "01c7e6942ff562768b0e5eb4b7134e3bd9337ef5c4073caa164f612bc3880169",
+    "provider": "google"
+  },
+  "content:reflexao/2026-01-14-confiabilidade-da-bíblia.md:es": {
+    "hash": "01c7e6942ff562768b0e5eb4b7134e3bd9337ef5c4073caa164f612bc3880169",
+    "provider": "google"
+  },
+  "content:reflexao/2026-08-27-amor-como-conducao-a-perfeicao.md:en": {
+    "hash": "a0d83ba8b7bbae3a9ade4691a025e0efe32dcab5c932ab888214b4c5a6c5bd2f",
+    "provider": "google"
+  },
+  "content:reflexao/2026-08-27-amor-como-conducao-a-perfeicao.md:es": {
+    "hash": "a0d83ba8b7bbae3a9ade4691a025e0efe32dcab5c932ab888214b4c5a6c5bd2f",
+    "provider": "google"
+  },
+  "content:reflexao/authors.yml:en": {
+    "hash": "6ffb6f456124148d2dff1eedc0c8501f55fed4c0d4a39ec669fcdc721bd71f26",
+    "provider": "google"
+  },
+  "content:reflexao/authors.yml:es": {
+    "hash": "6ffb6f456124148d2dff1eedc0c8501f55fed4c0d4a39ec669fcdc721bd71f26",
+    "provider": "google"
+  },
+  "content:docs/intro.md:en": {
+    "hash": "61ea991208e07f6d506ca80a568ed5f789cb529d79c90f98cb392465b41c738d",
+    "provider": "google"
+  },
+  "content:docs/intro.md:es": {
+    "hash": "61ea991208e07f6d506ca80a568ed5f789cb529d79c90f98cb392465b41c738d",
+    "provider": "google"
+  },
+  "content:docs/tutorial-extras/_category_.json:en": {
+    "hash": "5fce0a0f8e0b3fb784178b5cc047c365d2ca61dd7d685e34d880acbefe8eb321",
+    "provider": "google"
+  },
+  "content:docs/tutorial-extras/_category_.json:es": {
+    "hash": "5fce0a0f8e0b3fb784178b5cc047c365d2ca61dd7d685e34d880acbefe8eb321",
+    "provider": "google"
+  },
+  "content:docs/tutorial-extras/manage-docs-versions.md:en": {
+    "hash": "033e94d64c0a787487717f19e3529387ef6dfd73ba812b99f738eb460857b83d",
+    "provider": "google"
+  },
+  "content:docs/tutorial-extras/manage-docs-versions.md:es": {
+    "hash": "033e94d64c0a787487717f19e3529387ef6dfd73ba812b99f738eb460857b83d",
+    "provider": "google"
+  },
+  "content:docs/tutorial-extras/translate-your-site.md:en": {
+    "hash": "cf5fd7e45096b92231319d8e296822b593c04bb9a85e70dbaefdcd531c4abaa3",
+    "provider": "google"
+  },
+  "content:docs/tutorial-extras/translate-your-site.md:es": {
+    "hash": "cf5fd7e45096b92231319d8e296822b593c04bb9a85e70dbaefdcd531c4abaa3",
+    "provider": "google"
+  },
+  "content:src/pages/markdown-page.md:en": {
+    "hash": "cb9b155f720a7de087d6d4b2cce7e40dc671caf5ef5017849ef64d5197f71efa",
+    "provider": "google"
+  },
+  "content:src/pages/markdown-page.md:es": {
+    "hash": "cb9b155f720a7de087d6d4b2cce7e40dc671caf5ef5017849ef64d5197f71efa",
+    "provider": "google"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "title": {
+    "message": "Bruno.",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "Bruno Logo",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Blog de Dev": {
+    "message": "Blog de Dev",
+    "description": "Navbar item with label Blog de Dev"
+  },
+  "item.label.Reflexões": {
+    "message": "Reflexões",
+    "description": "Navbar item with label Reflexões"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub",
+    "description": "Navbar item with label GitHub"
+  }
+}

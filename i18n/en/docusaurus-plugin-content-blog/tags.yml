@@ -1,0 +1,68 @@
+docusaurus:
+  label: Docusaurus
+  permalink: /docusaurus
+  description: Docusaurus tag description
+
+ia:
+  label: AI
+  permalink: /ia
+  description: Tag for topics about Artificial Intelligence (AI).
+
+agents-md:
+  label: AGENTS.md
+  permalink: /agents-md
+  description: Tag about the AGENTS.md file, instruction manual and rules for development AIs.
+
+kilo-ai:
+  label: Kilo AI
+  permalink: /kilo-ai
+  description: Tag about using the Kilo AI IDE with Artificial Intelligence.
+
+opencode:
+  label: opencode
+  permalink: /opencode
+  description: Tag about opencode, an AI tool for development via terminal.
+
+python:
+  label: Python
+  permalink: /python
+  description: Tag about the Python programming language.
+
+fastapi:
+  label: FastAPI
+  permalink: /fastapi
+  description: Tag about the FastAPI asynchronous web framework for Python.
+
+prompt-engineering:
+  label: Prompt Engineering
+  permalink: /prompt-engineering
+  description: Tag about creating instructions and prompts for Artificial Intelligence.
+
+segurança:
+  label: Security
+  permalink: /seguranca
+  description: Tag about security, cybersecurity and code auditing.
+
+harbour:
+  label: Harbor, xHarbour, Clipper
+  permalink: /harbour
+  description: "Harbor is an open source programming language, based on the Clipper language, which is widely used for business application development. xHarbour is an extension of Harbor, offering additional features and improvements. The \"Harbour, xHarbour, Clipper\" tag covers topics related to these programming languages, including development, tips, tutorials, and discussions about their applications and communities."
+claude-code:
+  label: Claude Code
+  permalink: /claude-code
+  description: "Tag about Claude Code, Anthropic's AI tool for terminal development."
+
+vscode:
+  label: VS Code
+  permalink: /vscode
+  description: Tag about Visual Studio Code, its extensions and settings.
+
+fivewin:
+  label: FiveWin
+  permalink: /fivewin
+  description: Tag about FiveWin, graphics library (GUI) for Harbor and xHarbour.
+
+debug:
+  label: Debug
+  permalink: /debug
+  description: Tag about code debugging, breakpoints and step-by-step execution.

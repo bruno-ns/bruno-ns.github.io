@@ -1,0 +1,68 @@
+docusaurus:
+  label: docusaurio
+  permalink: /docusaurus
+  description: Descripción de la etiqueta Docusaurus
+
+ia:
+  label: AI
+  permalink: /ia
+  description: Etiqueta para temas sobre Inteligencia Artificial (IA).
+
+agents-md:
+  label: AGENTES.md
+  permalink: /agents-md
+  description: Etiqueta sobre el archivo AGENTS.md, manual de instrucciones y reglas para el desarrollo de IA.
+
+kilo-ai:
+  label: Kilo IA
+  permalink: /kilo-ai
+  description: Etiqueta sobre el uso de Kilo AI IDE con Inteligencia Artificial.
+
+opencode:
+  label: código abierto
+  permalink: /opencode
+  description: Etiqueta sobre opencode, una herramienta de IA para desarrollo vía terminal.
+
+python:
+  label: Pitón
+  permalink: /python
+  description: Etiqueta sobre el lenguaje de programación Python.
+
+fastapi:
+  label: API rápida
+  permalink: /fastapi
+  description: Etiqueta sobre el marco web asíncrono FastAPI para Python.
+
+prompt-engineering:
+  label: Ingeniería rápida
+  permalink: /prompt-engineering
+  description: Etiqueta sobre la creación de instrucciones e indicaciones para la Inteligencia Artificial.
+
+segurança:
+  label: Seguridad
+  permalink: /seguranca
+  description: Etiqueta sobre seguridad, ciberseguridad y auditoría de código.
+
+harbour:
+  label: Puerto, xHarbour, Clíper
+  permalink: /harbour
+  description: "Harbour es un lenguaje de programación de código abierto, basado en el lenguaje Clipper, que se utiliza ampliamente para el desarrollo de aplicaciones empresariales. xHarbour es una extensión de Harbour que ofrece funciones y mejoras adicionales. La etiqueta \"Harbour, xHarbour, Clipper\" cubre temas relacionados con estos lenguajes de programación, incluido desarrollo, sugerencias, tutoriales y debates sobre sus aplicaciones y comunidades."
+claude-code:
+  label: Código Claude
+  permalink: /claude-code
+  description: Etiqueta sobre Claude Code, la herramienta de inteligencia artificial de Anthropic para el desarrollo de terminales.
+
+vscode:
+  label: Código VS
+  permalink: /vscode
+  description: Etiqueta sobre Visual Studio Code, sus extensiones y configuraciones.
+
+fivewin:
+  label: cinco victorias
+  permalink: /fivewin
+  description: Etiqueta sobre FiveWin, biblioteca de gráficos (GUI) para Harbour y xHarbour.
+
+debug:
+  label: Depurar
+  permalink: /debug
+  description: Etiqueta sobre depuración de código, puntos de interrupción y ejecución paso a paso.

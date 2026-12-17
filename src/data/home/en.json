@@ -1,0 +1,374 @@
+{
+  "meta": {
+    "title": "Bruno - Software Developer",
+    "description": "Software Developer with more than 10 years of experience in transforming business challenges into efficient and scalable technological solutions."
+  },
+  "hero": {
+    "avatarAlt": "Bruno's profile photo",
+    "kicker": "Digital Interface • Software Development",
+    "codeRole": "Software Developer",
+    "tagline": "Software Developer"
+  },
+  "about": {
+    "title": "About me",
+    "lead": "I've been a software developer since 2012, transforming business challenges into efficient and scalable technological solutions",
+    "paragraphs": [
+      "I've worked with Java, retail and distribution systems, mobile apps, integrations with APIs and various databases. I immersed myself in the world of legacy systems (xHarbour): I needed to go beyond \"it works or doesn't work\" and start to deeply understand the entire programming language, discovering how things really operate behind the scenes.",
+      "I worked directly on critical systems, involving ERP, ATM integrations, Internet Banking, credit engines and data migration between platforms. Complex scenarios, heavy business rules and high responsibility.",
+      "I'm not the type of developer who only performs tasks. I question, analyze, understand the context and seek the best possible solution — often simplifying what already exists and avoiding problems before they even happen.",
+      "For me, development is this: taking something complex, breaking it down into parts, understanding every detail and transforming it into a functional, efficient solution that really solves the problem.",
+      "And I continue this process every day — learning, evolving and building better and better things."
+    ]
+  },
+  "skills": {
+    "title": "Skills",
+    "categories": [
+      {
+        "key": "languages",
+        "name": "Languages",
+        "icon": "code",
+        "includeInCode": true,
+        "items": [
+          {
+            "key": "java",
+            "name": "Java",
+            "icon": "code",
+            "logo": "java"
+          },
+          {
+            "key": "xharbour",
+            "name": "xHarbour",
+            "icon": "terminal"
+          },
+          {
+            "key": "csharp",
+            "name": "W#",
+            "icon": "code",
+            "logo": "csharp"
+          },
+          {
+            "key": "go",
+            "name": "Go",
+            "icon": "code",
+            "logo": "go"
+          },
+          {
+            "key": "php",
+            "name": "PHP",
+            "icon": "code",
+            "logo": "php"
+          },
+          {
+            "key": "elixir",
+            "name": "Elixir",
+            "icon": "code",
+            "logo": "elixir"
+          },
+          {
+            "key": "sql",
+            "name": "SQL/PL-SQL",
+            "icon": "storage"
+          }
+        ]
+      },
+      {
+        "key": "frameworks",
+        "name": "Frameworks and Technologies",
+        "icon": "settings",
+        "includeInCode": true,
+        "items": [
+          {
+            "key": "spring-boot",
+            "name": "Spring Boot",
+            "icon": "settings",
+            "logo": "springboot"
+          },
+          {
+            "key": "spring-mvc",
+            "name": "Spring MVC",
+            "icon": "settings",
+            "logo": "spring"
+          },
+          {
+            "key": "spring-security",
+            "name": "Spring Security",
+            "icon": "security",
+            "logo": "spring"
+          },
+          {
+            "key": "spring-ws",
+            "name": "Spring Web Services",
+            "icon": "web",
+            "logo": "spring"
+          },
+          {
+            "key": "hibernate",
+            "name": "JPA (Hibernate)",
+            "icon": "storage",
+            "logo": "hibernate"
+          },
+          {
+            "key": "phoenix",
+            "name": "Phoenix",
+            "icon": "local_fire_department",
+            "logo": "phoenixframework"
+          },
+          {
+            "key": "dotnet",
+            "name": "DotNet (.Net)",
+            "icon": "developer_board",
+            "logo": "dotnet"
+          },
+          {
+            "key": "npm",
+            "name": "NPM",
+            "icon": "inventory_2",
+            "logo": "npm"
+          }
+        ]
+      },
+      {
+        "key": "databases",
+        "name": "Database",
+        "icon": "storage",
+        "includeInCode": true,
+        "items": [
+          {
+            "key": "mysql",
+            "name": "MySQL",
+            "icon": "storage",
+            "logo": "mysql"
+          },
+          {
+            "key": "postgresql",
+            "name": "PostgreSQL",
+            "icon": "storage",
+            "logo": "postgresql"
+          },
+          {
+            "key": "firebird",
+            "name": "Firebird",
+            "icon": "local_fire_department",
+            "logo": "firebird"
+          },
+          {
+            "key": "oracle",
+            "name": "Oracle",
+            "icon": "storage",
+            "logo": "oracle"
+          }
+        ]
+      },
+      {
+        "key": "integrations",
+        "name": "Integrations and APIs",
+        "icon": "api",
+        "includeInCode": true,
+        "items": [
+          {
+            "key": "apis",
+            "name": "REST and SOAP APIs",
+            "icon": "api"
+          },
+          {
+            "key": "banking",
+            "name": "Banking systems (ATM, Internet Banking)",
+            "icon": "account_balance"
+          },
+          {
+            "key": "credit",
+            "name": "Credit Engines",
+            "icon": "credit_card"
+          },
+          {
+            "key": "distributed",
+            "name": "Distributed systems",
+            "icon": "sync"
+          },
+          {
+            "key": "heterogeneous",
+            "name": "Heterogeneous systems",
+            "icon": "sync"
+          }
+        ]
+      },
+      {
+        "key": "devops",
+        "name": "DevOps and Tools",
+        "icon": "build",
+        "includeInCode": true,
+        "items": [
+          {
+            "key": "git",
+            "name": "Git",
+            "icon": "merge",
+            "logo": "git"
+          },
+          {
+            "key": "github",
+            "name": "GitHub",
+            "icon": "code",
+            "logo": "github"
+          },
+          {
+            "key": "bitbucket",
+            "name": "Bitbucket",
+            "icon": "cloud",
+            "logo": "bitbucket"
+          },
+          {
+            "key": "cicd",
+            "name": "CI/CD",
+            "icon": "autorenew"
+          },
+          {
+            "key": "docker",
+            "name": "Docker",
+            "icon": "developer_board",
+            "logo": "docker"
+          },
+          {
+            "key": "linux",
+            "name": "Linux/WSL",
+            "icon": "computer",
+            "logo": "linux"
+          },
+          {
+            "key": "maven",
+            "name": "Maven",
+            "icon": "inventory",
+            "logo": "apachemaven"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "name": "Data, ETL and Migration",
+        "icon": "analytics",
+        "includeInCode": true,
+        "items": [
+          {
+            "key": "pentaho",
+            "name": "Pentaho Data Integration (ETL)",
+            "icon": "data_usage"
+          },
+          {
+            "key": "etl",
+            "name": "ETL",
+            "icon": "transform"
+          },
+          {
+            "key": "migration",
+            "name": "Data migration",
+            "icon": "swap_horiz"
+          },
+          {
+            "key": "validation",
+            "name": "Data validation",
+            "icon": "fact_check"
+          }
+        ]
+      },
+      {
+        "key": "soft-skills",
+        "name": "Skills",
+        "icon": "psychology",
+        "includeInCode": false,
+        "items": [
+          {
+            "key": "learning",
+            "name": "Ease of learning",
+            "icon": "school"
+          },
+          {
+            "key": "organization",
+            "name": "Organization",
+            "icon": "checklist"
+          },
+          {
+            "key": "problem-solving",
+            "name": "Solving complex problems",
+            "icon": "troubleshoot"
+          },
+          {
+            "key": "communication",
+            "name": "Technical communication",
+            "icon": "forum"
+          },
+          {
+            "key": "knowledge-sharing",
+            "name": "Knowledge sharing",
+            "icon": "share"
+          },
+          {
+            "key": "analytical",
+            "name": "Process analytical view",
+            "icon": "insights"
+          },
+          {
+            "key": "adaptability",
+            "name": "Adaptability",
+            "icon": "tune"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Featured projects",
+    "action": "Access",
+    "items": [
+      {
+        "key": "blog",
+        "title": "Dev Blog",
+        "description": "Articles about AI, Xharbour, prompt engineering, VS Code and development.",
+        "tags": [
+          "Docusaurus",
+          "React",
+          "Markdown"
+        ],
+        "href": "/blog"
+      },
+      {
+        "key": "reflexao",
+        "title": "Reflections",
+        "description": "Personal thoughts and reflections on faith, purpose and technology.",
+        "tags": [
+          "Docusaurus",
+          "Guys"
+        ],
+        "href": "/reflexao"
+      },
+      {
+        "key": "github",
+        "title": "GitHub",
+        "description": "Public repositories and open source contributions.",
+        "tags": [
+          "Git",
+          "Open Source"
+        ],
+        "href": "https://github.com/bruno-ns"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "items": [
+      {
+        "key": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/bruno-nogueira-silva-b2b590281",
+        "value": "linkedin.com/in/bruno-nogueira-silva-b2b590281"
+      },
+      {
+        "key": "github",
+        "label": "GitHub",
+        "url": "https://github.com/bruno-ns",
+        "value": "github.com/bruno-ns"
+      }
+    ]
+  },
+  "philosophy": {
+    "text": "I am an **eternal learner**: *\"Teach the righteous, and he will increase in knowledge\"* (Proverbs 9:9b). I will continue exploring to learn more and more."
+  }
+}
