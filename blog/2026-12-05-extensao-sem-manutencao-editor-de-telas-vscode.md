@@ -118,6 +118,10 @@ E ele avisa de problemas **antes** de o programa rodar: ID repetido, dois campos
 3. Shift+F7 gera o `.prg`.
 4. Compilo o `.rc` e o `.prg` como sempre.
 
+No vídeo, o caminho completo: o dataset com a tabela e o schema, os campos, o botão Salvar e o `.prg` gerado. Ele começa sem som; para ouvir a narração desde o início, clique em **Ouvir com narração**.
+
+<div dangerouslySetInnerHTML={{__html: '<div style="position:relative"><video id="video-editor-de-telas" src="/img/serie-ia-xharbour/editor-de-telas.mp4" poster="/img/serie-ia-xharbour/editor-de-telas-capa.jpg" autoplay muted loop playsinline controls preload="metadata" style="width:100%;border-radius:8px;display:block" onvolumechange="if(!this.muted){var b=this.parentNode.querySelector(\'button\');if(b){b.style.display=\'none\'}}" aria-label="Vídeo do editor de telas no VS Code: o dataset é adicionado com tabela, schema e chave, os campos Nome e CPF e o botão Salvar são arrastados e configurados, e o Shift+F7 gera o código .prg da tela."></video><button type="button" onclick="var v=document.getElementById(\'video-editor-de-telas\');v.muted=false;v.volume=1;v.currentTime=0;v.play();this.style.display=\'none\'" style="position:absolute;top:12px;right:12px;padding:8px 14px;border:0;border-radius:999px;background:rgba(0,0,0,.75);color:#fff;font-size:15px;font-weight:600;cursor:pointer">🔊 Ouvir com narração</button></div>'}} />
+
 Uma tela de cadastro simples, que antes levava a tarde entre desenhar e escrever `REDEFINE`, agora sai em minutos. A tela de teste das imagens acima (quatro abas e 17 controles, carregando e gravando no banco) está no formato do editor e abre nele para qualquer ajuste.
 
 ## Organizando tudo: uma branch de pré-produção e um site
