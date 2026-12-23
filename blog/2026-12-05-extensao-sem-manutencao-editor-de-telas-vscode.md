@@ -44,6 +44,8 @@ Até aqui, para fazer uma tela no FiveWin, eu editava o arquivo `.res` usando o 
 
 No final são posição e tamanho em "unidades de diálogo". Para saber se ficou bom, só compilando o recurso, linkando o sistema e abrindo a tela. E depois ainda tinha que escrever no `.prg` um `REDEFINE` para cada controle, com o mesmo ID, sem errar.
 
+Então pensei comigo mesmo, vou melhorar essa extensão com ajuda a Inteligência Artificial, e foi exatamente o que comecei a fazer. Sempre crio um arquivo markdown descrevendo a ideia que está na minha cabeça, e claro já colocando instruções de designer, estrutura, organização de código, conforme a experiência que tenho. Depois de vários tokens e instruções obtive um editor de tela funcional no VS Code.
+
 Agora fica assim:
 
 ![Captura do editor de telas no VS Code: à esquerda, a tela de cadastro com abas e o campo Nome selecionado, com linhas de medida mostrando a distância até os vizinhos; à direita, a paleta de componentes e o painel de propriedades do campo selecionado; embaixo, a bandeja com o dataset da tela.](../static/img/serie-ia-xharbour/editor-visao-geral.png)
