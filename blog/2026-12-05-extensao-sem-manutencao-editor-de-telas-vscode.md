@@ -84,6 +84,10 @@ Aperta **T**, clica nos campos na ordem que o Tab deve seguir (ou arrasta no pai
 
 > *Repare que na imagem a segunda opção do rádio aparece como "Button". É uma limitação conhecida: o editor ainda trata cada opção do rádio como um controle separado. Está anotado para uma próxima versão.*
 
+E nem todo campo precisa ir para o banco. Com `DATASET` e `FIELD`, o que é digitado é gravado; só com `VAR`, o valor fica na tela, o que serve para uma simulação ou um cálculo. Os dois podem conviver na mesma tela:
+
+![Editor de telas com uma tela de teste de três abas; a aba Simulação tem campos ligados apenas a VAR, que não são gravados no banco, e a lista suspensa Finalidade está selecionada, com as suas propriedades no painel à direita.](../static/img/serie-ia-xharbour/editor-field-e-var.png)
+
 ## O código da tela sai sozinho
 
 Desenhou a tela que você quer, então basta clicar em **Generate / update the .prg** (Shift+F7), e `Voilà`:
