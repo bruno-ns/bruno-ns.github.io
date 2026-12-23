@@ -208,7 +208,7 @@ No caso da Anthropic, porém, o choque entre o marketing agressivo dos planos e 
 
 ![Infográfico do IPO: as assinaturas fixas são 19,8% da receita e cerca de 42% da computação; margem estimada de 92% na API e 50% nos planos fixos; US$ 900,9 bilhões em compromissos de computação.](../static/img/serie-ia-xharbour/claude-conta-do-ipo.svg)
 
-Não precisa ser um gêncio ou ter uma teoria da conspiração para entender por que a torneira fechou exatamente agora. Basta abrir o **Form S-1** que a Anthropic protocolou na SEC em **26 de outubro de 2026** antes do seu IPO na Nasdaq (ticker `ANT`, precificado a US$ 83 em 18 de novembro e fechando o primeiro pregão a US$ 97,17 em 19 de novembro — avaliação entre US$ 1,27 trilhão pela Forbes e US$ 1,8 trilhão pela CNBC).
+Não precisa ser um gênio ou ter uma teoria da conspiração para entender por que a torneira fechou exatamente agora. Basta abrir o **Form S-1** que a Anthropic protocolou na SEC em **26 de outubro de 2026** antes do seu IPO na Nasdaq (ticker `ANT`, precificado a US$ 83 em 18 de novembro e fechando o primeiro pregão a US$ 97,17 em 19 de novembro — avaliação entre US$ 1,27 trilhão pela Forbes e US$ 1,8 trilhão pela CNBC).
 
 Os números do prospecto explicam o fim da era do "Uber com balinha e água":
 
