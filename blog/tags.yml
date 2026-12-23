@@ -66,3 +66,28 @@ debug:
   label: Debug
   permalink: /debug
   description: Tag sobre depuração de código, breakpoints e execução passo a passo.
+
+anthropic:
+  label: Anthropic
+  permalink: /anthropic
+  description: Tag sobre a Anthropic, empresa criadora do Claude.
+
+tokens:
+  label: Tokens
+  permalink: /tokens
+  description: Tag sobre consumo, custo e economia de tokens em ferramentas de IA.
+
+shrinkflation:
+  label: Shrinkflation
+  permalink: /shrinkflation
+  description: Tag sobre reduflação (pagar o mesmo e receber menos).
+
+engenharia-de-software:
+  label: Engenharia de Software
+  permalink: /engenharia-de-software
+  description: Tag sobre práticas de engenharia de software.
+
+openai:
+  label: OpenAI
+  permalink: /openai
+  description: Tag sobre a OpenAI, seus modelos e ferramentas.
