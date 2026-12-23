@@ -17,6 +17,8 @@ No [primeiro](./2026-10-17-ia-aprendeu-xharbour-lendo-codigo-componentes.md) eu 
 
 ## A tela escolhida
 
+![A mesma tela, com 69 campos e 5 abas: 700 linhas antes e 135 linhas depois, uma redução de 80%.](../static/img/serie-ia-xharbour/linkedin-antes-depois-1x1.png)
+
 Escolhi o **cadastro de filiais** (aqui vou chamar de `cad_0001`). É uma tela antiga, que funciona bem há anos, e que tem tudo que um cadastro típico do ERP tem:
 
 - uma lista para escolher o registro (Novo, Editar, Excluir, Visualizar);
