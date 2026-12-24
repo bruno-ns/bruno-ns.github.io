@@ -102,7 +102,7 @@ Este projeto é de uso pessoal. Todos os direitos reservados.
 ## 📧 Contato
 
 - **GitHub**: [bruno-ns](https://github.com/bruno-ns)
-- **LinkedIn**: [Bruno](https://linkedin.com/in/bruno-nogueira-silva-b2b590281)
+- **LinkedIn**: [Bruno](https://linkedin.com/in/bruno-ns)
 
 ---
 

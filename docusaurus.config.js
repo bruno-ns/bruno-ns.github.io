@@ -137,7 +137,7 @@ const config = {
             items: [
               {
                 label: 'LinkedIn',
-                href: 'https://www.linkedin.com/in/bruno-nogueira-silva-b2b590281',
+                href: 'https://www.linkedin.com/in/bruno-ns',
               },
             ],
           },
