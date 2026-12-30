@@ -13,7 +13,7 @@ Você abre o LinkendIn, YouTube, ou um blog de tecnologia e parece que todo mund
 
 Nos últimos meses, comecei a esbarrar cada vez mais no termo **Skills** quando o assunto é fluxo de trabalho com agentes de código. De um lado, vi um vídeo do Mano Deyvin reunindo uma thread inteira do X cheia de recomendações da comunidade — de `/grill-me` a `Superpowers`, passando por `Ponytail`, `Caveman` e `Impeccable`. De outro, li o relato bem mais cético do Fabio Akita explicando como ele usa suas próprias skills para manter mais de 40 repositórios no GitHub e por que ele recomenda, logo de cara, **não copiar a skill de ninguém**.
 
-Como bom desenvolvedor, que eu acho que sou 🤷🏽‍♂️, fui pesquisar a fundo o que é uma skill, o que faz de "milagre". Pelo menos a entender finalmente o que são essas tais skills — mas, sinceramente, também me deixou com uma pulga atrás da orelha sobre qual caminho seguir nos meus projetos de desenvolvimento.
+Como bom desenvolvedor, que eu acho que sou 🤷🏽‍♂️, fui pesquisar a fundo o que é uma skill e o que ela faz de tão "milagroso". A pesquisa me ajudou a finalmente entender o que são essas tais skills — mas, sinceramente, também me deixou com uma pulga atrás da orelha sobre qual caminho seguir nos meus projetos de desenvolvimento.
 
 ---
 

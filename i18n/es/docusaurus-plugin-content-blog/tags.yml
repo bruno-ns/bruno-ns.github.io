@@ -66,3 +66,43 @@ debug:
   label: Depurar
   permalink: /debug
   description: Etiqueta sobre depuración de código, puntos de interrupción y ejecución paso a paso.
+
+skills:
+  label: Skills
+  permalink: /skills
+  description: Etiqueta sobre skills para agentes de IA, con instrucciones reutilizables cargadas bajo demanda.
+
+agentes-de-codigo:
+  label: Agentes de Código
+  permalink: /agentes-de-codigo
+  description: Etiqueta sobre agentes de IA que programan.
+
+desenvolvimento-de-software:
+  label: Desarrollo de Software
+  permalink: /desenvolvimento-de-software
+  description: Etiqueta sobre el día a día del desarrollo de software.
+
+anthropic:
+  label: Anthropic
+  permalink: /anthropic
+  description: Etiqueta sobre Anthropic, la empresa creadora de Claude.
+
+tokens:
+  label: Tokens
+  permalink: /tokens
+  description: Etiqueta sobre consumo, costo y ahorro de tokens en herramientas de IA.
+
+shrinkflation:
+  label: Shrinkflation
+  permalink: /shrinkflation
+  description: Etiqueta sobre reduflación (pagar lo mismo y recibir menos).
+
+engenharia-de-software:
+  label: Ingeniería de Software
+  permalink: /engenharia-de-software
+  description: Etiqueta sobre prácticas de ingeniería de software.
+
+openai:
+  label: OpenAI
+  permalink: /openai
+  description: Etiqueta sobre OpenAI, sus modelos y herramientas.

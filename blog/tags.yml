@@ -91,3 +91,18 @@ openai:
   label: OpenAI
   permalink: /openai
   description: Tag sobre a OpenAI, seus modelos e ferramentas.
+
+skills:
+  label: Skills
+  permalink: /skills
+  description: Tag sobre skills para agentes de IA, com instruções reutilizáveis carregadas sob demanda.
+
+agentes-de-codigo:
+  label: Agentes de Código
+  permalink: /agentes-de-codigo
+  description: Tag sobre agentes de IA que programam.
+
+desenvolvimento-de-software:
+  label: Desenvolvimento de Software
+  permalink: /desenvolvimento-de-software
+  description: Tag sobre o dia a dia do desenvolvimento de software.

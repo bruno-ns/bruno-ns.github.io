@@ -66,3 +66,43 @@ debug:
   label: Debug
   permalink: /debug
   description: Tag about code debugging, breakpoints and step-by-step execution.
+
+skills:
+  label: Skills
+  permalink: /skills
+  description: Tag about AI agent skills, which are reusable instructions loaded on demand.
+
+agentes-de-codigo:
+  label: Coding Agents
+  permalink: /agentes-de-codigo
+  description: Tag about AI agents that write code.
+
+desenvolvimento-de-software:
+  label: Software Development
+  permalink: /desenvolvimento-de-software
+  description: Tag about day-to-day software development.
+
+anthropic:
+  label: Anthropic
+  permalink: /anthropic
+  description: Tag about Anthropic, the company that created Claude.
+
+tokens:
+  label: Tokens
+  permalink: /tokens
+  description: Tag about token usage, cost and savings in AI tools.
+
+shrinkflation:
+  label: Shrinkflation
+  permalink: /shrinkflation
+  description: Tag about shrinkflation (paying the same and getting less).
+
+engenharia-de-software:
+  label: Software Engineering
+  permalink: /engenharia-de-software
+  description: Tag about software engineering practices.
+
+openai:
+  label: OpenAI
+  permalink: /openai
+  description: Tag about OpenAI, its models and tools.
